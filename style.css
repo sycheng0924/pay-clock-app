@@ -1,0 +1,67 @@
+:root {
+  --band: #1c3a2f;
+  --on-band: #e8f0ea;
+  --ink: #17201c;
+  --muted: #56605b;
+  --page: #e8f0ea;
+  --surface: #ffffff;
+  --line: #d5dbd8;
+  --link: #1c5a43;
+  --marigold: #f4c542;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --band: #1a372b;
+    --ink: #e6ece9;
+    --muted: #a2ada8;
+    --page: #101513;
+    --surface: #18201c;
+    --line: #2a3530;
+    --link: #f4c542;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --band: #1a372b;
+  --ink: #e6ece9;
+  --muted: #a2ada8;
+  --page: #101513;
+  --surface: #18201c;
+  --line: #2a3530;
+  --link: #f4c542;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.band { background: var(--band); color: var(--on-band); padding: 40px 16px 48px; }
+.wrap { max-width: 680px; margin: 0 auto; }
+.brand { display: inline-flex; align-items: center; gap: 16px; color: var(--on-band); text-decoration: none; }
+.brand img { width: 64px; height: 64px; border-radius: 15px; }
+.brand span { font: 700 32px/1.1 "Gabarito", system-ui, sans-serif; letter-spacing: -0.01em; }
+.band p { margin: 20px 0 0; max-width: 34em; opacity: 0.92; }
+.promise { font: 700 28px/1.2 "Gabarito", system-ui, sans-serif; margin: 24px 0 0; max-width: 20em; }
+main { padding: 8px 16px 64px; }
+h1 { font: 700 32px/1.2 "Gabarito", system-ui, sans-serif; margin: 40px 0 8px; }
+h2 { font: 600 21px/1.25 "Gabarito", system-ui, sans-serif; margin: 32px 0 6px; }
+p, li { max-width: 38em; }
+a { color: var(--link); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 4px; }
+/* The contact box carries the gold of the app's meter. */
+.contact {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--marigold);
+  border-radius: 14px;
+  padding: 20px 24px;
+  margin-top: 32px;
+}
+.contact h2 { margin-top: 0; }
+.meta { color: var(--muted); }
+footer { border-top: 1px solid var(--line); padding: 24px 16px 40px; color: var(--muted); }
+footer .wrap { display: flex; gap: 24px; flex-wrap: wrap; }

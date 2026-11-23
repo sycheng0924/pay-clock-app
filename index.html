@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pay Clock help and contact</title>
+  <meta name="description" content="Help for Pay Clock, the Android and iPhone app that shows your salary ticking up second by second while you work, with a wish list priced in hours of work.">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="band">
+    <div class="wrap">
+      <a class="brand" href="./">
+        <img src="icon-180.png" alt="">
+        <span>Pay Clock</span>
+      </a>
+      <p class="promise">Pay by the second.</p>
+      <p>Pay Clock shows your salary as a meter that runs while you work: today's earnings ticking up second by second, with this month and this year beside it, and a wish list that shows what things cost in hours of work. It's for fun and motivation; your payslip is what counts.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Help</h1>
+
+    <h2>How is my pay per second worked out?</h2>
+    <p>Each month's salary is spread over that month's working time: your hours for each weekday, minus the unpaid lunch break, minus days off, leave and public holidays. A short month therefore pays more per second than a long one, and every month adds up to exactly your monthly salary.</p>
+    <ul>
+      <li>Marking a day as off, leave or a holiday moves its share to the other working days of that month.</li>
+      <li>A month with no working days at all (say, a month of leave) is still paid, spread over its calendar days.</li>
+      <li>Amounts are rounded down, so the meter never shows money that isn't earned yet.</li>
+    </ul>
+
+    <h2>Raises, new hours, overtime and bonuses</h2>
+    <ul>
+      <li><strong>Pay rises</strong> apply from their date (Settings → Pay history). Earlier days keep the salary they had.</li>
+      <li><strong>New working hours or lunch</strong> apply from the day you change them. Days before the change keep exactly what they earned; the rest of that month shares what is left of the salary. Changes made on the day you set up the app correct the setup instead, back to 1 January.</li>
+      <li><strong>Overtime</strong> is added per day in the Calendar, in 15-minute steps, and pays that month's rate times the overtime rate you choose in Settings (1×, 1.25×, 1.5× or 2×).</li>
+      <li><strong>A bonus</strong> or 13th-month pay is added in one go at the start of its payout date.</li>
+    </ul>
+
+    <h2>Days off and “Working today?”</h2>
+    <p>On a usual working day, the app asks once whether you're working. If you never open the app that day, it counts as worked. You can change any day afterwards in the Calendar: worked, day off, leave or holiday.</p>
+
+    <h2>Public holidays</h2>
+    <p>Holidays for more than 200 countries and regions come with the app and work offline. Choose yours in Settings → Public holidays; where holidays differ by region (for example England and Scotland, or US states), choose the region too. The data covers 2026 to 2030 and is extended with app updates. It comes from <a href="https://date.nager.at">Nager.Date</a>, with Taiwan and Macao from the open-source <a href="https://github.com/vacanza/holidays">holidays</a> library. If a date is wrong for you, change that day in the Calendar.</p>
+
+    <h2>Wishes and the pot</h2>
+    <p>The pot is what you've earned this year, minus your regular monthly expenses (if you entered them) and the wishes you've ticked as bought. Expenses are spread over your working time like your salary, so the pot grows a little slower while you work and never drops on days off; overtime and bonuses go to the pot in full. If the pot doesn't match what you really have (say you started in the middle of the year), set it in Settings → Your pot at any time; it keeps growing from there. Wishes you give up don't count. New wishes go to the end of the list; drag a wish by the handle at its right to change the order, or tap ⋮ → Sort by price. At New Year the app asks whether to carry what's left into the new year or start from zero; only an unspent pot is carried, never a shortfall. If you don't open the app at all during a year, that year counts as carried, so nothing is lost. Each year's earnings stay separate in the Summary.</p>
+
+    <h2>Does the app run in the background?</h2>
+    <p>No. Nothing runs when the app is closed, and there are no notifications. Every number is worked out from the clock each time you open the app.</p>
+
+    <h2>Hiding amounts</h2>
+    <p>Tap the eye at the top of the meter to show dots instead of amounts on every screen. Tap it again to show them.</p>
+
+    <h2>Moving to a new phone</h2>
+    <p>Everything is kept only on your phone, with no account or sync. On a new phone, set the app up again: this year's earnings are worked out again from your salary and hours, but days you changed in the calendar, overtime, bonuses and wishes don't move over.</p>
+
+    <section class="contact">
+      <h2>Contact</h2>
+      <p>Questions, ideas or a holiday date that looks wrong: <a href="mailto:jsvk.uk@gmail.com?subject=Pay%20Clock">jsvk.uk@gmail.com</a>. Pay Clock is made by JSVK Limited.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a href="privacy.html">Privacy policy</a>
+      <span>© 2026 JSVK Limited</span>
+    </div>
+  </footer>
+</body>
+</html>
